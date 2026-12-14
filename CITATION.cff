@@ -10,6 +10,14 @@ authors:
     affiliation: "Decadentry"
 version: "1.0.0"
 date-released: "2026-12-14"
+doi: "10.5281/zenodo.25211891"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25211890"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25211891"
+    description: "Version 1.0.0"
 license: MIT
 repository-code: "https://github.com/Decadentry/structdent"
 keywords:

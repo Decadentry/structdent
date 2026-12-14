@@ -1,7 +1,7 @@
 # structdent
 
 [![tests](https://github.com/Decadentry/structdent/actions/workflows/tests.yml/badge.svg)](https://github.com/Decadentry/structdent/actions/workflows/tests.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25211890.svg)](https://doi.org/10.5281/zenodo.25211890)
 [![License: MIT](https://img.shields.io/badge/License-MIT-teal.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)
 
@@ -189,7 +189,12 @@ structural quantities a study reports. Not for clinical use, not a medical devic
 
 ## How to cite
 
-Please cite the software (DOI above; see `CITATION.cff`) and the source paper:
+Software: Boustani Hezarani H. structdent: structural versus voxelwise uncertainty for dental CBCT
+segmentation ensembles. Version 1.0.0. Zenodo; 2026. doi:[10.5281/zenodo.25211891](https://doi.org/10.5281/zenodo.25211891)
+(all versions: [10.5281/zenodo.25211890](https://doi.org/10.5281/zenodo.25211890); see `CITATION.cff`).
+Technical note: [doi:10.5281/zenodo.25211950](https://doi.org/10.5281/zenodo.25211950) (also `docs/technical_note.pdf`).
+
+Please also cite the source paper:
 Trautmann LLC, Wijeratne PA, Ronen I, Simpson IJA. Evaluating structural uncertainty in accelerated
 MRI: are voxelwise measures useful surrogates? MLMI 2025, LNCS. doi:10.1007/978-3-032-09513-8_49.
 Data: Wang Y, et al. A multi-modal dental dataset for semi-supervised deep learning image

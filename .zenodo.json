@@ -11,6 +11,7 @@
     {"identifier": "10.1007/978-3-032-09513-8_49", "relation": "references", "resource_type": "publication-conferencepaper", "scheme": "doi"},
     {"identifier": "arXiv:2503.10527", "relation": "references", "resource_type": "publication-preprint", "scheme": "arxiv"},
     {"identifier": "10.1038/s41597-024-04306-9", "relation": "references", "resource_type": "publication-article", "scheme": "doi"},
-    {"identifier": "10.5281/zenodo.10597292", "relation": "references", "resource_type": "dataset", "scheme": "doi"}
+    {"identifier": "10.5281/zenodo.10597292", "relation": "references", "resource_type": "dataset", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.25211950", "relation": "isSupplementedBy", "resource_type": "publication-technicalnote", "scheme": "doi"}
   ]
 }
