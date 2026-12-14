@@ -1,0 +1,51 @@
+\begin{thebibliography}{1}
+
+\bibitem{lakshminarayanan2017}
+Balaji Lakshminarayanan, Alexander Pritzel, and Charles Blundell.
+\newblock Simple and scalable predictive uncertainty estimation using deep
+  ensembles.
+\newblock In {\em Advances in Neural Information Processing Systems 30 (NeurIPS
+  2017)}, 2017.
+\newblock arXiv:1612.01474.
+
+\bibitem{mehrtash2020}
+Alireza Mehrtash, William~M. Wells, Clare~M. Tempany, Purang Abolmaesumi, and
+  Tina Kapur.
+\newblock Confidence calibration and predictive uncertainty estimation for deep
+  medical image segmentation.
+\newblock {\em IEEE Transactions on Medical Imaging}, 39(12):3868--3878, 2020.
+
+\bibitem{maierhein2024}
+Lena Maier-Hein, Annika Reinke, Patrick Godau, et~al.
+\newblock Metrics reloaded: recommendations for image analysis validation.
+\newblock {\em Nature Methods}, 21(2):195--212, 2024.
+
+\bibitem{trautmann2025}
+Luca L.~C. Trautmann, Peter~A. Wijeratne, Itamar Ronen, and Ivor J.~A. Simpson.
+\newblock Evaluating structural uncertainty in accelerated {MRI}: Are voxelwise
+  measures useful surrogates?
+\newblock In {\em Machine Learning in Medical Imaging (MLMI 2025), held with
+  MICCAI 2025}, Lecture Notes in Computer Science. Springer, 2025.
+\newblock arXiv:2503.10527.
+
+\bibitem{billot2023}
+Benjamin Billot, Douglas~N. Greve, Oula Puonti, Axel Thielscher, Koen
+  Van~Leemput, Bruce Fischl, Adrian~V. Dalca, and Juan~Eugenio Iglesias.
+\newblock {SynthSeg}: Segmentation of brain {MRI} scans of any contrast and
+  resolution without retraining.
+\newblock {\em Medical Image Analysis}, 86:102789, 2023.
+
+\bibitem{wang2025sts}
+Yaqi Wang, Fan Ye, Yifei Chen, Chengkai Wang, Chengyu Wu, Feng Xu, Zhean Ma,
+  Yi~Liu, Yifan Zhang, Mingguo Cao, and Xiaodiao Chen.
+\newblock A multi-modal dental dataset for semi-supervised deep learning image
+  segmentation.
+\newblock {\em Scientific Data}, 12:117, 2025.
+
+\bibitem{ronneberger2015}
+Olaf Ronneberger, Philipp Fischer, and Thomas Brox.
+\newblock {U-Net}: Convolutional networks for biomedical image segmentation.
+\newblock In {\em Medical Image Computing and Computer-Assisted Intervention
+  (MICCAI 2015)}, volume 9351 of {\em LNCS}, pages 234--241, 2015.
+
+\end{thebibliography}

@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "structdent: Structural versus voxelwise uncertainty for dental CBCT segmentation ensembles"
+abstract: "Python library and CLI that compares voxelwise ensemble uncertainty with structural read-outs (structure volumes, their across-member coefficient of variation, bias against a reference, coverage of the reference by the ensemble spread, component counts, Dice and HD95) for one scan or a cohort, with a study of seed ensembles of 2D U-Nets on the public STS-3D-Tooth CBCT data. Carries the evaluation question of Trautmann, Wijeratne, Ronen and Simpson (MLMI 2025) to dental CBCT segmentation. Research and education use only."
+type: software
+authors:
+  - family-names: "Boustani Hezarani"
+    given-names: "Hossein"
+    orcid: "https://orcid.org/0009-0007-8481-0498"
+    affiliation: "Decadentry"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/Decadentry/structdent"
+keywords:
+  - uncertainty quantification
+  - dental CBCT
+  - tooth segmentation
+  - deep ensembles
+  - evaluation
+  - reproducibility
+references:
+  - type: conference-paper
+    title: "Evaluating Structural Uncertainty in Accelerated MRI: Are Voxelwise Measures Useful Surrogates?"
+    authors:
+      - family-names: "Trautmann"
+        given-names: "Luca L. C."
+      - family-names: "Wijeratne"
+        given-names: "Peter A."
+      - family-names: "Ronen"
+        given-names: "Itamar"
+      - family-names: "Simpson"
+        given-names: "Ivor J. A."
+    collection-title: "Machine Learning in Medical Imaging (MLMI 2025)"
+    year: 2025
+    doi: "10.1007/978-3-032-09513-8_49"
+  - type: article
+    title: "A multi-modal dental dataset for semi-supervised deep learning image segmentation"
+    authors:
+      - family-names: "Wang"
+        given-names: "Yaqi"
+      - name: "et al."
+    journal: "Scientific Data"
+    year: 2025
+    volume: 12
+    start: 117
+    doi: "10.1038/s41597-024-04306-9"

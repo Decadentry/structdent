@@ -1,0 +1,16 @@
+{
+  "title": "structdent: Structural versus voxelwise uncertainty for dental CBCT segmentation ensembles",
+  "upload_type": "software",
+  "description": "<p>Python library and CLI that compares voxelwise ensemble uncertainty (per-voxel SD across members, nine summary statistics) with structural read-outs: structure volumes, their coefficient of variation across members, bias against a reference segmentation, coverage of the reference by the ensemble spread, component counts, Dice and HD95. Includes a cohort study of seed ensembles of 2D U-Nets (two sizes, five seeds, three-fold patient-level cross-validation, test-time noise and a noise-only baseline) on the public STS-3D-Tooth CBCT data (CC BY 4.0; fetched by script, not redistributed). Carries the evaluation question of Trautmann, Wijeratne, Ronen and Simpson (MLMI 2025; doi:10.1007/978-3-032-09513-8_49) from accelerated MRI reconstruction to dental CBCT segmentation. Independent work; not endorsed by the paper's authors. Research and education use only; not a medical device.</p>",
+  "creators": [
+    {"name": "Boustani Hezarani, Hossein", "orcid": "0009-0007-8481-0498", "affiliation": "Decadentry"}
+  ],
+  "keywords": ["uncertainty quantification", "dental CBCT", "tooth segmentation", "deep ensembles", "evaluation", "reproducibility"],
+  "license": "MIT",
+  "related_identifiers": [
+    {"identifier": "10.1007/978-3-032-09513-8_49", "relation": "references", "resource_type": "publication-conferencepaper", "scheme": "doi"},
+    {"identifier": "arXiv:2503.10527", "relation": "references", "resource_type": "publication-preprint", "scheme": "arxiv"},
+    {"identifier": "10.1038/s41597-024-04306-9", "relation": "references", "resource_type": "publication-article", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.10597292", "relation": "references", "resource_type": "dataset", "scheme": "doi"}
+  ]
+}
